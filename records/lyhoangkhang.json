@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "muadogmatem",
+    "email": "khangdzcutiok1@gmail.com"
+  },
+  "domain": "lyhoangkhang",
+  "records": {
+    "TXT": [
+      "vc-domain-verify=lyhoangkhang.moe.page,fff9a327b41a70329d35"
+    ]
+  },
+  "proxied": false
+}
