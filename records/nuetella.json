@@ -1,0 +1,13 @@
+{
+    "owner": {
+        "username": "narihatagi",
+        "email": ""
+    },
+    "domain": "nuetella",
+    "records": {
+        "A": [
+            "94.156.180.148"
+        ]
+    },
+    "proxied": false
+}
