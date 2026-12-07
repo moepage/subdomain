@@ -5,8 +5,8 @@
   },
   "domain": "mita",
   "records": {
-    "CNAME": [
-      "miside-intro.pages.dev"
+    "A": [
+      "34.104.183.178"
     ]
   },
   "proxied": false
