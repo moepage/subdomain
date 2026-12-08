@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "MrYangGeorge"
+  },
+  "domain": "vlsi",
+  "records": {
+    "CNAME": "mryanggeorge.github.io"
+  },
+  "proxied": false
+}
