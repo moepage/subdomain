@@ -3,9 +3,9 @@
     "username": "Nicholas-Tritsaris",
     "email": "nicholas.tritsaris13@bk.ru"
   },
+  "domain": "xxt3ny",
   "records": {
     "CNAME": "nicholas-tritsaris.github.io"
-    ],
   },
   "proxied": true
 }
