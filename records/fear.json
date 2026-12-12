@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "vloxsins"
+  },
+  "domain": "fear",
+  "records": {
+    "CNAME": ["vloxsins.github.io"]
+  },
+  "proxied": false
+}
