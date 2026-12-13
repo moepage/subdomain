@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "vloxsins"
+  },
+  "domain": "_github-pages-challenge-vloxsins.fear",
+  "records": {
+    "TXT": [
+      "becca512fe92544d1c961b32b39916"
+    ]
+  },
+  "proxied": false
+}
