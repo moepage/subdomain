@@ -1,0 +1,14 @@
+{
+    "owner": {
+        "username": "celestifyx",
+        "email": "celestifyx@gmail.com"
+    },
+
+    "domain": "vylen",
+
+    "records": {
+        "CNAME": "vylen.gitlab.io"
+    },
+
+    "proxied": false
+}
