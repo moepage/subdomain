@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "Nicholas-Tritsaris",
+    "email": "nicholas.tritsaris13@bk.ru"
+  },
+  "domain": "_discord.blocksco",
+  "records": {
+    "TXT": [
+      "dh=3c8d5adcb9808c75875c2fcf88a53721d9f0b604"
+    ]
+  },
+  "proxied": false
+}
