@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "fuss7"
+  },
+  "domain": "anteiku",
+  "records": {
+    "CNAME": "54a79f7098692387.vercel-dns-017.com"
+  },
+  "proxied": false
+}

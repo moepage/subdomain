@@ -4,7 +4,10 @@
   },
   "domain": "_vercel",
   "records": {
-    "TXT": ["vc-domain-verify=yukitan.moe.page,1cbae8831f59fd9bdcf3"]
+    "TXT": [
+      "vc-domain-verify=yukitan.moe.page,1cbae8831f59fd9bdcf3",
+      "vc-domain-verify=anteiku.moe.page,1ceb2fb36d1fea6a90d6"
+    ]
   },
   "proxied": false
 }
