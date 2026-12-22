@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "saurabhhbansal"
+  },
+  "domain": "fotos",
+  "records": {
+    "CNAME": ["saurabhhbansal.github.io"]
+  },
+  "proxied": false
+}
