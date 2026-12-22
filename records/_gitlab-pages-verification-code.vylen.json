@@ -1,0 +1,14 @@
+{
+    "owner": {
+        "username": "celestifyx",
+        "email": "celestifyx@gmail.com"
+    },
+
+    "domain": "_gitlab-pages-verification-code.vylen",
+
+    "records": {
+        "TXT": ["gitlab-pages-verification-code=5464d64ea97facbb1356907b4fe53287"]
+    },
+
+    "proxied": false
+}
