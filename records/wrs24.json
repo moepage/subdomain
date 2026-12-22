@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "vavilov8-code",
+    "email": "vavilov8@gmail.com"
+  },
+  "domain": "wrs24",
+  "records": {
+    "A": ["1.2.3.4"]
+  },
+  "proxied": false
+}
