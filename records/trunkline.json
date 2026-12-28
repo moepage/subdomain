@@ -1,0 +1,6 @@
+{
+  "owner": { "username": "Nicholas-Tritsaris" },
+  "domain": "trunkline",
+  "records": { "CNAME": "nicholas-tritsaris.github.io" },
+  "proxied": false
+}
