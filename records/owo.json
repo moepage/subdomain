@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "yangcz333"
+  },
+  "domain": "owo",
+  "records": {
+    "CNAME": [
+      "owo.zipsite.eu"
+    ]
+  },
+  "proxied": false
+}
