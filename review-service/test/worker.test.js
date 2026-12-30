@@ -5,7 +5,7 @@ import { parseToken, sign, tokenFor } from "../src/security.js";
 import migration from "../migrations/0001_reviews.sql?raw";
 
 vi.mock("../src/github-app.js", async () => {
-  const { githubClient } = await import("../../scripts/github.js");
+  const { githubClient } = await import("../../src/github/client.js");
   return {
     appClient: async (config) =>
       githubClient(config.GITHUB_TOKEN, config.GITHUB_REPOSITORY),

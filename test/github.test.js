@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { githubClient } from "../scripts/github.js";
+import { githubClient } from "../src/github/client.js";
 
 const entry = (index) => ({
   path: `records/test${index}.json`,

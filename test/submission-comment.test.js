@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import {
   submissionComment,
   translateError,
-} from "../scripts/submission-comment.js";
+} from "../src/messages/submission-comment.js";
 const input = {
   pr: {
     number: 42,

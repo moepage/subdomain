@@ -7,7 +7,8 @@ Apple Watch Mail web views vary by watchOS version, mail client, and settings. T
 ## Components
 
 - `.github/workflows/review-submission.yml`: privileged `pull_request_target` workflow; executes only the trusted base revision. Applicant files are retrieved as bounded data through GitHub's API, never executed or installed. No PR checkout, artifact execution, or shell interpolation of applicant content.
-- `scripts/validate-submission.js`: shared format and ownership checks, used in GitHub Actions and again by the service before merging.
+- `scripts/review-pr.js`: entry point run by the workflow. Keep this path stable: the workflow runs it from each PR's base commit, so moving it can break PRs that are already open.
+- `src/`: code shared by GitHub Actions and the Worker. `src/validation.js` holds the format and ownership checks, run in Actions and again by the service before merging. Redeploy the Worker after changing this directory; merging to `main` does not update it.
 - `review-service/`: Cloudflare Worker, D1 database, and native Cloudflare email integration. Approval links contain signed, expiring bearer tokens. They grant authority over one PR revision; keep them private.
 - `.github/workflows/test.yml`: unprivileged tests for the validator and the Worker.
 
