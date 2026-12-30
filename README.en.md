@@ -69,6 +69,14 @@ Automated checks validate format, not website safety. Maintenance changes, owner
 
 See [review automation setup](docs/review-automation.md) for the GitHub workflow, email delivery, and the small Cloudflare review service. The email links show details and require a deliberate button press before changing a PR.
 
+## Non-profit and license
+
+moe.page is run on a non-profit basis: subdomains are free, there is no advertising, and the maintainers cover the running costs themselves.
+
+The code is released under the [MIT License](LICENSE).
+
+To report abuse of a subdomain, [open an issue](https://github.com/moepage/subdomain/issues) with the address and what you found.
+
 ## Acknowledgments
 
 Thanks to [Cloudflare](https://www.cloudflare.com/) for its infrastructure and support.

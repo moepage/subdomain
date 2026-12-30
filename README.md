@@ -69,6 +69,14 @@
 
 请查看 [自动审核与邮件服务配置](docs/review-automation.md)。自动检查仅验证格式，不判断网站内容是否合规。涉及所有权转移、删除记录或清理旧 DNS 值的变更需要人工处理。`owner.email` 是可选字段，提交到公开仓库后所有人均可查看。
 
+## 非营利与许可证
+
+moe.page 以非营利方式运营：域名免费，不投放广告，运营费用由维护者自行承担。
+
+本项目代码采用 [MIT 许可证](LICENSE) 发布。
+
+如发现域名被滥用，请[提交 issue](https://github.com/moepage/subdomain/issues)，并附上网址和具体情况。
+
 ## 鸣谢
 
 - 感谢 [Cloudflare](https://www.cloudflare.com/) 提供的强大支持。
