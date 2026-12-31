@@ -1,5 +1,5 @@
 import { createPrivateKey } from "node:crypto";
-import { githubClient } from "../../scripts/github.js";
+import { githubClient } from "../../src/github/client.js";
 
 const encoded = (value) => Buffer.from(value).toString("base64url");
 

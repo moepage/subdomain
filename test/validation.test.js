@@ -3,8 +3,8 @@ import assert from "node:assert/strict";
 import {
   validateRecord,
   validateSubmission,
-} from "../scripts/validate-submission.js";
-import { collectReview } from "../scripts/github.js";
+} from "../src/validation.js";
+import { collectReview } from "../src/github/collect-review.js";
 const record = () => ({
   owner: { username: "alice", email: "alice@example.com" },
   domain: "luna",

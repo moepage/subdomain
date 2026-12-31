@@ -1,4 +1,4 @@
-import { collectReview } from "../../scripts/github.js";
+import { collectReview } from "../../src/github/collect-review.js";
 import { appClient } from "./github-app.js";
 import {
   approvalComment,

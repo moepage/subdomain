@@ -1,8 +1,9 @@
 import fs from "node:fs";
 import { createHmac } from "node:crypto";
-import { collectReview, githubClient } from "./github.js";
+import { githubClient } from "../src/github/client.js";
+import { collectReview } from "../src/github/collect-review.js";
+import { marker, submissionComment } from "../src/messages/submission-comment.js";
 
-import { marker, submissionComment } from "./submission-comment.js";
 const event = JSON.parse(
   fs.readFileSync(process.env.GITHUB_EVENT_PATH, "utf8"),
 );
