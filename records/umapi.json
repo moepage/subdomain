@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "h4rcakedv"
+  },
+  "domain": "umapi",
+  "records": {
+    "CNAME": ["api.kyio.web.id"]
+  },
+  "proxied": false
+}
