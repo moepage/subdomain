@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "vloxsins"
+  },
+  "domain": "_github-pages-challenge-vloxsins.kitty",
+  "records": {
+    "TXT": [
+      "3e0b341a3930071291737920f0c8c4"
+    ]
+  },
+  "proxied": false
+}
