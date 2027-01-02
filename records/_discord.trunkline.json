@@ -1,0 +1,6 @@
+{
+  "owner": { "username": "Nicholas-Tritsaris" },
+  "domain": "_discord.trunkline",
+  "records": { "TXT": ["dh=95be6d7073fd0e1536854fb370878da1b3732592"] },
+  "proxied": false
+}
